@@ -4,8 +4,6 @@ Inkling is a Linux app that turns your photos into flat, graphic portraits. Save
 
 It draws from your photo instead of generating a new picture, so the pose, hair and expression stay yours. Everything runs on your computer, and your photos never leave it.
 
-![Four photos, each above the portrait Inkling made from it](docs/examples.webp)
-
 ## What you can do
 
 - **Pick a look.** Choose from nine styles, then change the colors, line weight, amount of detail, clothes and backdrop.
@@ -51,4 +49,4 @@ Inkling's code is under the [MIT license](LICENSE).
 
 Inkling is inspired by the work of the Japanese artist **KYNE**. It's a fan project, and isn't affiliated with or endorsed by the artist. If you love the style, please support the original work.
 
-The example photos are in the public domain (CC0), by [Tanja Heffner](https://commons.wikimedia.org/wiki/File:Confident_Eye_Contact_(Unsplash).jpg), [Alex Lambley](https://commons.wikimedia.org/wiki/File:Daring_(Unsplash).jpg), [Yeshi Kangrang](https://commons.wikimedia.org/wiki/File:Love_is_in_the_Air_(Unsplash).jpg), [Toa Heftiba](https://commons.wikimedia.org/wiki/File:Closed_Eyes_(Unsplash).jpg) and [Michael Dam](https://commons.wikimedia.org/wiki/File:Happy_daughter_(Unsplash).jpg). The lettering is [Bricolage Grotesque](https://github.com/ateliertriay/bricolage).
+The photo in the screenshots is in the public domain (CC0), by [Alex Lambley](https://commons.wikimedia.org/wiki/File:Daring_(Unsplash).jpg). The lettering is [Bricolage Grotesque](https://github.com/ateliertriay/bricolage).
