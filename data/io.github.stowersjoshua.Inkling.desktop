@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Inkling
+Comment=Turn photos into bold ink portraits
+Exec="@APP@/inkling.sh" %f
+Icon=io.github.stowersjoshua.Inkling
+Categories=Graphics;Photography;GTK;
+Keywords=photo;portrait;art;poster;wallpaper;
+MimeType=image/jpeg;image/png;image/webp;image/heif;image/heic;application/x-inkling;
+StartupNotify=true

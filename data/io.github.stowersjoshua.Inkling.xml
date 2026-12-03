@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-inkling">
+    <comment>Inkling project</comment>
+    <sub-class-of type="application/zip"/>
+    <icon name="io.github.stowersjoshua.Inkling"/>
+    <glob pattern="*.inkling"/>
+  </mime-type>
+</mime-info>
